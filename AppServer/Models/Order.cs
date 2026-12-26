@@ -12,21 +12,21 @@ public class Order
 
     /// <summary>
     /// The order name.
-    /// <summary>
+    /// </summary>
     public string? Name { get; set; }
 
     /// <summary>
     /// The Date and time when the order was placed.
-    /// <summary>
+    /// </summary>
     public DateTime Date { get; set; }
 
     /// <summary>
     /// The total amount for the order, including taxes and discounts.
-    /// <summary>
+    /// </summary>
     public decimal TotalAmount { get; set; }
 
     /// <summary>
     /// The vehicles list for an order.
-    /// <summary>
+    /// </summary>
     public ICollection<Vehicle> Vehicles { get; set; } = new List<Vehicle>();
 }

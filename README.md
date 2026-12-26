@@ -56,7 +56,7 @@ public class Vehicle
 </PropertyGroup>
 ```
 
-- Otherwise you can provide documentation through [schema definition documentation](https://chillicream.com/docs/hotchocolate/v13/defining-a-schema/documentation).
+- Otherwise you can provide documentation through [schema definition documentation](https://chillicream.com/docs/hotchocolate/v16/defining-a-schema/documentation).
 
 ## Local installation
 - run `dotnet ef database update` to run db migrations.
@@ -65,7 +65,7 @@ public class Vehicle
 
 
 ## Resources
-- [Official documentation.](https://chillicream.com/docs/hotchocolate/v13)
-- [Resolver injection of a DbContext.](https://chillicream.com/docs/hotchocolate/v13/integrations/entity-framework#resolver-injection-of-a-dbcontext)
+- [Official documentation.](https://chillicream.com/docs/hotchocolate/v16)
+- [Resolver injection of a DbContext.](https://chillicream.com/docs/hotchocolate/v16/integrations/entity-framework#resolver-injection-of-a-dbcontext)
 - [DbContext pooling.](https://learn.microsoft.com/en-us/ef/core/performance/advanced-performance-topics?tabs=with-di%2Cexpression-api-with-constant#dbcontext-pooling)
 - [GraphQL voyager.](https://github.com/graphql-kit/graphql-voyager)
