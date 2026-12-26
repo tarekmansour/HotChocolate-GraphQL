@@ -68,5 +68,5 @@ public class Vehicle
     /// <summary>
     /// The order related to the vehicle.
     /// </summary>
-    public Order Order { get; set; }
+    public Order Order { get; set; } = null!;
 }

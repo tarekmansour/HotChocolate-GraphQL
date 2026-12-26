@@ -23,7 +23,8 @@ public class OrderConfiguration : IEntityTypeConfiguration<Order>
             {
                 Id = 1,
                 Name = "NewOrder-124",
-                Date = DateTime.Now.AddDays(-1),
+                // Keep seed data constant: a value that changes on each run blocks EF Core migrations.
+                Date = new DateTime(2024, 5, 30, 22, 15, 13, 937, DateTimeKind.Local).AddTicks(2221),
                 TotalAmount = 45000m
             }
         );

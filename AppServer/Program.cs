@@ -10,7 +10,7 @@ builder.Services.AddPooledDbContextFactory<ApplicationDbContext>(options =>
 
 builder.Services
     .AddGraphQLServer()
-    .RegisterDbContext<ApplicationDbContext>(DbContextKind.Pooled)
+    .RegisterDbContextFactory<ApplicationDbContext>()
     .AddQueryType<Query>()
     .AddProjections();
 
@@ -21,3 +21,5 @@ app.MapGraphQL();
 app.UseGraphQLVoyager();
 
 app.Run();
+
+public partial class Program;
